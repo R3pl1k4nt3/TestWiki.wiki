@@ -60,5 +60,13 @@ Podemos incluir tablas:
 |CurNeg|**Texto _texto_ texto**|
 |NegrCur|***Texto texto Texto***|
 
+
+### Imagenes
+![](https://static.wikia.nocookie.net/reinoanimalia/images/8/88/Zorro_rojo_4.png/revision/latest/scale-to-width-down/492?cb=20130514223627&path-prefix=es)
+
+<img src = "https://static.wikia.nocookie.net/reinoanimalia/images/8/88/Zorro_rojo_4.png/revision/latest/scale-to-width-down/492?cb=20130514223627&path-prefix=es" width=30%>
+
+
+
 [md]:<https://markdown.es/>
 
