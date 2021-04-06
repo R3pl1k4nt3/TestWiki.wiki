@@ -16,4 +16,12 @@ Lista de tareas:
 
 - [x] Estudiar
 - [ ] Realizar los ejercicios
+- [ ] Aprobar la asignatura
 
+
+### Enlaces
+
+Prácticas en [Markdown][md].
+
+
+[md]:<https://markdown.es/>
